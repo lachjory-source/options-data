@@ -1,0 +1,35 @@
+{
+  "utc": "2026-12-17T18:14:38.215687+00:00",
+  "session": "2026-12-16",
+  "ran_during_market_hours": true,
+  "minutes_late": 314.6,
+  "versions": {
+    "yfinance": "1.8.0",
+    "pandas": "3.1.2",
+    "python": "3.11.18"
+  },
+  "collector_run": "50123519098",
+  "tickers": {
+    "SPY": {
+      "spot": 696.1500244140625,
+      "spot_live": 716.989990234375,
+      "session": "2026-12-16",
+      "contracts": 4180,
+      "kb": 122.1
+    },
+    "QQQ": {
+      "spot": 638.9400024414062,
+      "spot_live": 664.5499267578125,
+      "session": "2026-12-16",
+      "contracts": 4401,
+      "kb": 128.6
+    },
+    "IWM": {
+      "spot": 258.5400085449219,
+      "spot_live": 264.3500061035156,
+      "session": "2026-12-16",
+      "contracts": 1834,
+      "kb": 51.2
+    }
+  }
+}
